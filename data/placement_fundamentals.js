@@ -9551,5 +9551,19 @@ export default [
         ],
         "answer": 1,
         "explanation": "git push --dry-run performs all the checks and displays what would be pushed, but does not actually send any data to the remote."
+    },
+    {
+        "id": "pf-683",
+        "topic": "Clone",
+        "difficulty": "Medium",
+        "question": "How do you clone only a single branch from a repository?",
+        "options": [
+            "git clone --single-branch --branch feature https://repo.com/project.git",
+            "git clone --only-branch feature https://repo.com/project.git",
+            "git clone --branch-only feature https://repo.com/project.git",
+            "git clone https://repo.com/project.git --filter=branch:feature"
+        ],
+        "answer": 0,
+        "explanation": "git clone --single-branch --branch <name> clones only the specified branch, reducing the amount of data downloaded significantly."
     }
 ];
