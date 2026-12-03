@@ -9579,5 +9579,19 @@ export default [
         ],
         "answer": 1,
         "explanation": "The standard way to sync a fork is to fetch from upstream and then merge upstream/main into your local main, then push to your fork."
+    },
+    {
+        "id": "pf-685",
+        "topic": "Upstream",
+        "difficulty": "Medium",
+        "question": "What does 'git push --set-upstream origin feature' establish?",
+        "options": [
+            "A new remote named origin",
+            "A tracking relationship between the local feature branch and origin/feature",
+            "A new upstream branch on origin",
+            "A fork relationship"
+        ],
+        "answer": 1,
+        "explanation": "--set-upstream (or -u) establishes a tracking relationship so that future git pull and git push commands on this branch know which remote branch to use."
     }
 ];
