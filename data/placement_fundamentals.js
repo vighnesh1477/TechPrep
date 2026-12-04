@@ -9593,5 +9593,19 @@ export default [
         ],
         "answer": 1,
         "explanation": "--set-upstream (or -u) establishes a tracking relationship so that future git pull and git push commands on this branch know which remote branch to use."
+    },
+    {
+        "id": "pf-686",
+        "topic": "Upstream",
+        "difficulty": "Medium",
+        "question": "What does 'git branch --set-upstream-to=origin/main' do?",
+        "options": [
+            "Creates a new branch tracking origin/main",
+            "Sets the current branch to track origin/main",
+            "Pushes the current branch to origin/main",
+            "Renames the current branch to main"
+        ],
+        "answer": 1,
+        "explanation": "git branch --set-upstream-to sets the current branch's upstream tracking reference, so git status shows ahead/behind info and git pull/push work without arguments."
     }
 ];
