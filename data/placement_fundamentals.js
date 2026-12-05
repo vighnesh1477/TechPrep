@@ -9635,5 +9635,19 @@ export default [
         ],
         "answer": 1,
         "explanation": "Git displays 'HEAD detached at <commit-hash>' to clearly indicate that HEAD is pointing to a commit rather than a branch reference."
+    },
+    {
+        "id": "pf-689",
+        "topic": "Squash",
+        "difficulty": "Medium",
+        "question": "What does git merge --squash feature do?",
+        "options": [
+            "Deletes the feature branch",
+            "Combines all feature branch commits into the staging area as uncommitted changes",
+            "Creates a squashed commit automatically",
+            "Rebases the feature branch into a single commit"
+        ],
+        "answer": 1,
+        "explanation": "git merge --squash takes all changes from the feature branch and stages them as a single unit of changes without creating a commit, letting you commit them as one."
     }
 ];
