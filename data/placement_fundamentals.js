@@ -9649,5 +9649,19 @@ export default [
         ],
         "answer": 1,
         "explanation": "git merge --squash takes all changes from the feature branch and stages them as a single unit of changes without creating a commit, letting you commit them as one."
+    },
+    {
+        "id": "pf-690",
+        "topic": "Squash",
+        "difficulty": "Medium",
+        "question": "What is the difference between squash merge and rebase squash?",
+        "options": [
+            "There is no difference",
+            "Squash merge stages changes on the target branch; rebase squash rewrites history on the feature branch",
+            "Rebase squash is faster",
+            "Squash merge preserves branch history"
+        ],
+        "answer": 1,
+        "explanation": "Squash merge combines changes into the staging area without modifying the feature branch, while rebase squash rewrites the feature branch's commits into one."
     }
 ];
