@@ -9691,5 +9691,19 @@ export default [
         ],
         "answer": 1,
         "explanation": "Squash combines a commit with the previous one, concatenating both commit messages so you can edit them into a single message."
+    },
+    {
+        "id": "pf-693",
+        "topic": "Bisect",
+        "difficulty": "Medium",
+        "question": "What is git bisect used for?",
+        "options": [
+            "Splitting a repository into two",
+            "Binary search through commit history to find the commit that introduced a bug",
+            "Comparing two branches",
+            "Dividing a large file into smaller parts"
+        ],
+        "answer": 1,
+        "explanation": "git bisect performs a binary search through the commit history, using good and bad markers to efficiently find the commit that introduced a bug."
     }
 ];
