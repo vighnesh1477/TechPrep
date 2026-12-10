@@ -9747,5 +9747,19 @@ export default [
         ],
         "answer": 1,
         "explanation": "The -L flag specifies a line range, so -L 10,20 shows blame information only for lines 10 through 20 of the file."
+    },
+    {
+        "id": "pf-697",
+        "topic": "Reflog",
+        "difficulty": "Medium",
+        "question": "What does git reflog show?",
+        "options": [
+            "Only commit messages",
+            "A log of where HEAD and branch references have pointed over time",
+            "Remote repository access logs",
+            "File modification logs"
+        ],
+        "answer": 1,
+        "explanation": "git reflog shows a chronological list of all movements of HEAD and branch references, including those from reset, rebase, checkout, and other operations."
     }
 ];
