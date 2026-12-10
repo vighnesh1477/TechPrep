@@ -9761,5 +9761,19 @@ export default [
         ],
         "answer": 1,
         "explanation": "git reflog shows a chronological list of all movements of HEAD and branch references, including those from reset, rebase, checkout, and other operations."
+    },
+    {
+        "id": "pf-698",
+        "topic": "Reflog",
+        "difficulty": "Medium",
+        "question": "How long are reflog entries kept by default?",
+        "options": [
+            "24 hours",
+            "30 days",
+            "90 days",
+            "Forever"
+        ],
+        "answer": 2,
+        "explanation": "By default, reflog entries for non-current branches are kept for 90 days, while entries for the current branch are kept for 30 days (configurable via gc.reflogExpire)."
     }
 ];
