@@ -9789,5 +9789,19 @@ export default [
         ],
         "answer": 1,
         "explanation": "git reflog records the previous position of the branch before the reset, so you can find the lost commit hash and reset back to it."
+    },
+    {
+        "id": "pf-700",
+        "topic": "Ignore (.gitignore)",
+        "difficulty": "Medium",
+        "question": "What is the global gitignore file location?",
+        "options": [
+            "~/.gitignore",
+            "~/.config/git/ignore",
+            "It depends on core.excludesFile configuration",
+            "/etc/gitignore"
+        ],
+        "answer": 2,
+        "explanation": "The global gitignore file path is determined by the core.excludesFile configuration, which defaults to ~/.config/git/ignore on many systems."
     }
 ];
