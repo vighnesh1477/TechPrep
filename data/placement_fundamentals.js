@@ -9775,5 +9775,19 @@ export default [
         ],
         "answer": 2,
         "explanation": "By default, reflog entries for non-current branches are kept for 90 days, while entries for the current branch are kept for 30 days (configurable via gc.reflogExpire)."
+    },
+    {
+        "id": "pf-699",
+        "topic": "Reflog",
+        "difficulty": "Medium",
+        "question": "How can you recover a commit that was lost after git reset --hard?",
+        "options": [
+            "It cannot be recovered",
+            "Find the commit in git reflog and reset to it",
+            "Run git undo",
+            "Restore from the remote only"
+        ],
+        "answer": 1,
+        "explanation": "git reflog records the previous position of the branch before the reset, so you can find the lost commit hash and reset back to it."
     }
 ];
