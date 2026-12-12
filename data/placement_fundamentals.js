@@ -9817,5 +9817,19 @@ export default [
         ],
         "answer": 1,
         "explanation": "git submodule add registers an external repository as a submodule at the specified path, storing a reference to a specific commit rather than copying files."
+    },
+    {
+        "id": "pf-702",
+        "topic": "Submodules",
+        "difficulty": "Medium",
+        "question": "What does git submodule update --init --recursive do?",
+        "options": [
+            "Updates all submodule references to latest",
+            "Initializes and clones all submodules including nested submodules",
+            "Deletes all submodules",
+            "Updates the .gitmodules file"
+        ],
+        "answer": 1,
+        "explanation": "This command initializes any uninitialized submodules, clones their repositories, and recursively does the same for any nested submodules."
     }
 ];
