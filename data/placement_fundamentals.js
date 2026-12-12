@@ -9803,5 +9803,19 @@ export default [
         ],
         "answer": 2,
         "explanation": "The global gitignore file path is determined by the core.excludesFile configuration, which defaults to ~/.config/git/ignore on many systems."
+    },
+    {
+        "id": "pf-701",
+        "topic": "Submodules",
+        "difficulty": "Medium",
+        "question": "What does git submodule add https://repo.com/lib.git libs/lib do?",
+        "options": [
+            "Copies all files from the repo into your project",
+            "Adds a reference to the external repository at the specified path without copying its history",
+            "Merges the external repository into yours",
+            "Creates a symbolic link to the repository"
+        ],
+        "answer": 1,
+        "explanation": "git submodule add registers an external repository as a submodule at the specified path, storing a reference to a specific commit rather than copying files."
     }
 ];
