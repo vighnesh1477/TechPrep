@@ -9845,5 +9845,19 @@ export default [
         ],
         "answer": 1,
         "explanation": "The .gitmodules file in the repository root stores the mapping between submodule paths and their remote URLs, and is tracked in version control."
+    },
+    {
+        "id": "pf-704",
+        "topic": "Git LFS",
+        "difficulty": "Medium",
+        "question": "What does Git LFS stand for?",
+        "options": [
+            "Git Large File System",
+            "Git Long File Support",
+            "Git Local File Storage",
+            "Git Logical File System"
+        ],
+        "answer": 0,
+        "explanation": "Git LFS stands for Git Large File System, an extension that replaces large files with pointer files while storing the actual content on a server."
     }
 ];
