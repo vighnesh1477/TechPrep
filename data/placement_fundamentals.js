@@ -9831,5 +9831,19 @@ export default [
         ],
         "answer": 1,
         "explanation": "This command initializes any uninitialized submodules, clones their repositories, and recursively does the same for any nested submodules."
+    },
+    {
+        "id": "pf-703",
+        "topic": "Submodules",
+        "difficulty": "Medium",
+        "question": "What file stores submodule configuration in a repository?",
+        "options": [
+            ".git/submodules",
+            ".gitmodules",
+            "submodules.json",
+            ".git/submodule-config"
+        ],
+        "answer": 1,
+        "explanation": "The .gitmodules file in the repository root stores the mapping between submodule paths and their remote URLs, and is tracked in version control."
     }
 ];
