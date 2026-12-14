@@ -9873,5 +9873,19 @@ export default [
         ],
         "answer": 1,
         "explanation": "git lfs track configures Git LFS to intercept matching files and store them on the LFS server, replacing them with lightweight pointer files in the repository."
+    },
+    {
+        "id": "pf-706",
+        "topic": "Hooks",
+        "difficulty": "Medium",
+        "question": "Where are Git hooks stored in a repository?",
+        "options": [
+            ".git/hooks/",
+            ".hooks/",
+            ".gitconfig/hooks/",
+            "hooks/ in the repository root"
+        ],
+        "answer": 0,
+        "explanation": "Git hooks are stored as scripts in the .git/hooks/ directory. Sample hooks with .sample extension are provided by default and need to be made executable."
     }
 ];
