@@ -9887,5 +9887,19 @@ export default [
         ],
         "answer": 0,
         "explanation": "Git hooks are stored as scripts in the .git/hooks/ directory. Sample hooks with .sample extension are provided by default and need to be made executable."
+    },
+    {
+        "id": "pf-707",
+        "topic": "Hooks",
+        "difficulty": "Medium",
+        "question": "Which hook runs before every commit?",
+        "options": [
+            "pre-commit",
+            "post-commit",
+            "commit-msg",
+            "prepare-commit-msg"
+        ],
+        "answer": 0,
+        "explanation": "The pre-commit hook runs before the commit is created, often used for linting, formatting checks, and running tests to ensure code quality."
     }
 ];
