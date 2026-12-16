@@ -9929,5 +9929,19 @@ export default [
         ],
         "answer": 1,
         "explanation": "A Git workflow is a recommended or prescribed set of rules and practices for how team members use Git branches, commits, and merges."
+    },
+    {
+        "id": "pf-710",
+        "topic": "Git Flow",
+        "difficulty": "Medium",
+        "question": "Which branches are mandatory in the Git Flow model?",
+        "options": [
+            "main and develop",
+            "main, develop, feature, release, and hotfix",
+            "Only main",
+            "main and feature"
+        ],
+        "answer": 0,
+        "explanation": "In Git Flow, main and develop are the two primary long-lived branches. Feature, release, and hotfix branches are created as needed."
     }
 ];
