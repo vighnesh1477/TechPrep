@@ -9999,5 +9999,19 @@ export default [
         ],
         "answer": 1,
         "explanation": "A pull request is a platform feature (GitHub, GitLab, etc.) that proposes merging changes from a source branch into a target branch, facilitating code review and discussion."
+    },
+    {
+        "id": "pf-715",
+        "topic": "Pull Requests",
+        "difficulty": "Medium",
+        "question": "Can you create a pull request from the same repository?",
+        "options": [
+            "No, pull requests only work across forks",
+            "Yes, you can create a PR between branches in the same repository",
+            "Only if you have admin access",
+            "Only for the main branch"
+        ],
+        "answer": 1,
+        "explanation": "Pull requests can be created between any two branches in the same repository, which is common in the Feature Branch Workflow."
     }
 ];
