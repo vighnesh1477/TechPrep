@@ -10055,5 +10055,19 @@ export default [
         ],
         "answer": 1,
         "explanation": "Modern CI/CD systems use configuration files stored in the repository itself (like GitHub Actions workflows or GitLab CI yml files), making pipelines version-controlled."
+    },
+    {
+        "id": "pf-719",
+        "topic": "Authentication",
+        "difficulty": "Medium",
+        "question": "What are the two primary methods for authenticating with Git remotes?",
+        "options": [
+            "FTP and SMTP",
+            "SSH keys and HTTPS with personal access tokens",
+            "Telnet and RDP",
+            "API keys and cookies"
+        ],
+        "answer": 1,
+        "explanation": "SSH keys and HTTPS with personal access tokens are the two primary authentication methods, with password-based authentication being deprecated by most platforms."
     }
 ];
