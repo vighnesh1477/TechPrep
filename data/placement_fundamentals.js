@@ -10041,5 +10041,19 @@ export default [
         ],
         "answer": 1,
         "explanation": "Git platforms like GitHub and GitLab send webhook notifications to CI/CD systems when events like pushes or pull requests occur, triggering automated builds and tests."
+    },
+    {
+        "id": "pf-718",
+        "topic": "CI/CD Integration",
+        "difficulty": "Medium",
+        "question": "What is a common pattern for CI/CD configuration files in Git repositories?",
+        "options": [
+            "Storing them in the .git directory",
+            "Storing them in the repository root (e.g., .github/workflows/, .gitlab-ci.yml)",
+            "Storing them on the CI server only",
+            "Storing them in a separate repository"
+        ],
+        "answer": 1,
+        "explanation": "Modern CI/CD systems use configuration files stored in the repository itself (like GitHub Actions workflows or GitLab CI yml files), making pipelines version-controlled."
     }
 ];
