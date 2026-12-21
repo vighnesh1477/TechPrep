@@ -10069,5 +10069,19 @@ export default [
         ],
         "answer": 1,
         "explanation": "SSH keys and HTTPS with personal access tokens are the two primary authentication methods, with password-based authentication being deprecated by most platforms."
+    },
+    {
+        "id": "pf-720",
+        "topic": "SSH Keys",
+        "difficulty": "Medium",
+        "question": "Which command generates a new SSH key pair?",
+        "options": [
+            "ssh-keygen",
+            "ssh-create",
+            "git ssh-key",
+            "keygen --ssh"
+        ],
+        "answer": 0,
+        "explanation": "ssh-keygen generates a new SSH key pair (private and public keys) that can be used for authenticating with Git remotes over SSH."
     }
 ];
