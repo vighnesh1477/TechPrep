@@ -10153,5 +10153,19 @@ export default [
         ],
         "answer": 1,
         "explanation": "A non-fast-forward rejection means the remote has commits you don't have locally. You should pull/rebase first to integrate those changes, then push."
+    },
+    {
+        "id": "pf-726",
+        "topic": "Troubleshooting",
+        "difficulty": "Medium",
+        "question": "What does 'fatal: not a git repository' error mean?",
+        "options": [
+            "Git is not installed",
+            "You are running a Git command outside of a Git repository directory",
+            "The .git folder is corrupted",
+            "The remote is down"
+        ],
+        "answer": 1,
+        "explanation": "This error occurs when you run a Git command in a directory that is not inside a Git repository (no .git directory in the current path or parent directories)."
     }
 ];
