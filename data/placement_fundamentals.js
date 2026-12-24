@@ -10167,5 +10167,19 @@ export default [
         ],
         "answer": 1,
         "explanation": "This error occurs when you run a Git command in a directory that is not inside a Git repository (no .git directory in the current path or parent directories)."
+    },
+    {
+        "id": "pf-727",
+        "topic": "Troubleshooting",
+        "difficulty": "Medium",
+        "question": "How do you fix a detached HEAD state while keeping your changes?",
+        "options": [
+            "Run git attach",
+            "Create a branch with git branch <name> or git switch -c <name> to save your work",
+            "Run git reset --hard",
+            "Delete the .git folder"
+        ],
+        "answer": 1,
+        "explanation": "Creating a new branch from the detached HEAD state preserves any commits you made, giving them a permanent reference point."
     }
 ];
