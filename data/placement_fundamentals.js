@@ -10181,5 +10181,19 @@ export default [
         ],
         "answer": 1,
         "explanation": "Creating a new branch from the detached HEAD state preserves any commits you made, giving them a permanent reference point."
+    },
+    {
+        "id": "pf-728",
+        "topic": "Merge Conflicts",
+        "difficulty": "Medium",
+        "question": "How do you resolve a merge conflict by keeping only 'ours' changes?",
+        "options": [
+            "git checkout --ours file.txt && git add file.txt",
+            "git resolve --ours file.txt",
+            "git merge --keep-ours file.txt",
+            "git conflict --ours file.txt"
+        ],
+        "answer": 0,
+        "explanation": "git checkout --ours file.txt resolves the conflict by keeping your version, then git add stages the resolved file to complete the merge."
     }
 ];
