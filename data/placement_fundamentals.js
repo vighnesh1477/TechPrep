@@ -10195,5 +10195,19 @@ export default [
         ],
         "answer": 0,
         "explanation": "git checkout --ours file.txt resolves the conflict by keeping your version, then git add stages the resolved file to complete the merge."
+    },
+    {
+        "id": "pf-729",
+        "topic": "Rebase",
+        "difficulty": "Medium",
+        "question": "What happens during a rebase conflict?",
+        "options": [
+            "Git automatically skips the conflicting commit",
+            "The rebase pauses, and you must resolve the conflict and run git rebase --continue",
+            "Git automatically resolves using 'ours'",
+            "The rebase is automatically aborted"
+        ],
+        "answer": 1,
+        "explanation": "When a conflict occurs during rebase, Git pauses the process, marks the conflicts, and waits for you to resolve them and run git rebase --continue."
     }
 ];
