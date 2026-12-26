@@ -10209,5 +10209,19 @@ export default [
         ],
         "answer": 1,
         "explanation": "When a conflict occurs during rebase, Git pauses the process, marks the conflicts, and waits for you to resolve them and run git rebase --continue."
+    },
+    {
+        "id": "pf-730",
+        "topic": "Rebase",
+        "difficulty": "Medium",
+        "question": "Why should you avoid rebasing shared (public) branches?",
+        "options": [
+            "It is too slow",
+            "It rewrites commit history, causing problems for collaborators who have already pulled those commits",
+            "It creates merge conflicts",
+            "It deletes the branch"
+        ],
+        "answer": 1,
+        "explanation": "Rebasing rewrites commit hashes, so anyone who already has the original commits will have diverged history, leading to duplicated commits and confusion."
     }
 ];
