@@ -10237,5 +10237,19 @@ export default [
         ],
         "answer": 1,
         "explanation": "If a cherry-pick encounters a conflict, Git pauses and marks the conflicting files, waiting for you to resolve them and then run git cherry-pick --continue."
+    },
+    {
+        "id": "pf-732",
+        "topic": "Reset",
+        "difficulty": "Medium",
+        "question": "What is the difference between git reset and git checkout for a file?",
+        "options": [
+            "They are identical",
+            "Reset moves the branch pointer; checkout only affects the working tree",
+            "Reset only affects the working tree; checkout moves the branch pointer",
+            "Reset is for branches, checkout is for files only"
+        ],
+        "answer": 1,
+        "explanation": "git reset moves the branch pointer (affecting which commit the branch points to), while git checkout only updates the working tree without moving the branch."
     }
 ];
