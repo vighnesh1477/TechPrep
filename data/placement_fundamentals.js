@@ -10279,5 +10279,19 @@ export default [
         ],
         "answer": 0,
         "explanation": "When both --worktree and --staged are specified, git restore resets the file in both the staging area and the working tree to match the specified source (default: HEAD)."
+    },
+    {
+        "id": "pf-735",
+        "topic": "Stash",
+        "difficulty": "Medium",
+        "question": "How do you list all stashed changes?",
+        "options": [
+            "git stash list",
+            "git stash show",
+            "git stash --list",
+            "git list-stashes"
+        ],
+        "answer": 0,
+        "explanation": "git stash list displays all entries in the stash stack, showing the stash index, branch name, and description message for each entry."
     }
 ];
