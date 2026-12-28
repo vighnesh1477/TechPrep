@@ -10265,5 +10265,19 @@ export default [
         ],
         "answer": 1,
         "explanation": "git revert commit1^..commit2 reverts all commits from commit1 to commit2 inclusive (the ^ ensures commit1 is included since the range is otherwise exclusive)."
+    },
+    {
+        "id": "pf-734",
+        "topic": "Restore",
+        "difficulty": "Medium",
+        "question": "What does git restore --worktree --staged file.txt do?",
+        "options": [
+            "Restores the file from the last commit to both the working tree and staging area",
+            "Only restores the staging area",
+            "Only restores the working tree",
+            "Deletes the file"
+        ],
+        "answer": 0,
+        "explanation": "When both --worktree and --staged are specified, git restore resets the file in both the staging area and the working tree to match the specified source (default: HEAD)."
     }
 ];
