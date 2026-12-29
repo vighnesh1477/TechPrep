@@ -10307,5 +10307,19 @@ export default [
         ],
         "answer": 0,
         "explanation": "git stash branch creates a new branch from the commit the stash was based on, applies the stash changes, and then drops the stash if successful."
+    },
+    {
+        "id": "pf-737",
+        "topic": "Stash",
+        "difficulty": "Medium",
+        "question": "How do you apply a specific stash entry by its index?",
+        "options": [
+            "git stash apply 0",
+            "git stash apply stash@{0}",
+            "Both A and B",
+            "git stash apply --index 0"
+        ],
+        "answer": 2,
+        "explanation": "Both git stash apply 0 (shorthand) and git stash apply stash@{0} (explicit) apply the first stash entry. The stash@{n} syntax is the full reflog-style reference."
     }
 ];
