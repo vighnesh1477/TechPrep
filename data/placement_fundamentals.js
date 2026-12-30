@@ -10321,5 +10321,19 @@ export default [
         ],
         "answer": 2,
         "explanation": "Both git stash apply 0 (shorthand) and git stash apply stash@{0} (explicit) apply the first stash entry. The stash@{n} syntax is the full reflog-style reference."
+    },
+    {
+        "id": "pf-738",
+        "topic": "Tags",
+        "difficulty": "Medium",
+        "question": "How do you verify a signed tag?",
+        "options": [
+            "git tag --verify v1.0",
+            "git tag -v v1.0",
+            "git verify-tag v1.0",
+            "git check-tag v1.0"
+        ],
+        "answer": 1,
+        "explanation": "git tag -v verifies a signed tag by checking the GPG signature against your keyring, confirming the tag was created by the claimed author."
     }
 ];
