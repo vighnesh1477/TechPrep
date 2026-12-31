@@ -10363,5 +10363,19 @@ export default [
         ],
         "answer": 0,
         "explanation": "Linux is not an acronym. It is derived from Linus + Unix, named after Linus Torvalds who created the Linux kernel in 1991."
+    },
+    {
+        "id": "pf-741",
+        "topic": "Linux Basics",
+        "difficulty": "Easy",
+        "question": "Which of the following is NOT a Linux distribution?",
+        "options": [
+            "Fedora",
+            "FreeBSD",
+            "Arch Linux",
+            "openSUSE"
+        ],
+        "answer": 1,
+        "explanation": "FreeBSD is a separate Unix-like operating system, not a Linux distribution. It has its own kernel and is derived from BSD Unix."
     }
 ];
