@@ -10377,5 +10377,19 @@ export default [
         ],
         "answer": 1,
         "explanation": "FreeBSD is a separate Unix-like operating system, not a Linux distribution. It has its own kernel and is derived from BSD Unix."
+    },
+    {
+        "id": "pf-742",
+        "topic": "Linux Basics",
+        "difficulty": "Easy",
+        "question": "What is the default shell in most Linux distributions?",
+        "options": [
+            "sh",
+            "csh",
+            "bash",
+            "zsh"
+        ],
+        "answer": 2,
+        "explanation": "Bash (Bourne Again Shell) is the default shell in most Linux distributions including Ubuntu, CentOS, and Debian."
     }
 ];
