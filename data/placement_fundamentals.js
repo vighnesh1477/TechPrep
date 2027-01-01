@@ -10391,5 +10391,19 @@ export default [
         ],
         "answer": 2,
         "explanation": "Bash (Bourne Again Shell) is the default shell in most Linux distributions including Ubuntu, CentOS, and Debian."
+    },
+    {
+        "id": "pf-743",
+        "topic": "Linux Basics",
+        "difficulty": "Easy",
+        "question": "Which command is used to check the Linux kernel version?",
+        "options": [
+            "linux --version",
+            "kernel -v",
+            "uname -r",
+            "ver"
+        ],
+        "answer": 2,
+        "explanation": "uname -r displays the kernel release version. For example, it might output 5.15.0-76-generic."
     }
 ];
