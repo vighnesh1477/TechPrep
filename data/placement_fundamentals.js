@@ -10405,5 +10405,19 @@ export default [
         ],
         "answer": 2,
         "explanation": "uname -r displays the kernel release version. For example, it might output 5.15.0-76-generic."
+    },
+    {
+        "id": "pf-744",
+        "topic": "Linux Basics",
+        "difficulty": "Easy",
+        "question": "What type of operating system is Linux?",
+        "options": [
+            "Proprietary",
+            "Open source",
+            "Freeware",
+            "Shareware"
+        ],
+        "answer": 1,
+        "explanation": "Linux is released under the GNU General Public License (GPL), making it open source software that anyone can view, modify, and distribute."
     }
 ];
